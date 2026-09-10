@@ -12,7 +12,7 @@ import {
   Users,
 } from "lucide-react";
 
-import logoAsset from "@/assets/minerva-logo.png.asset.json";
+import logoAsset from "@/assets/minerva-owl.png.asset.json";
 import heroImg from "@/assets/hero-network.jpg";
 import fragmentedImg from "@/assets/fragmented.jpg";
 import mountainsImg from "@/assets/cta-mountains.jpg";
